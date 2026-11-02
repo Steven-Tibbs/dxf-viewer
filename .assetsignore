@@ -1,0 +1,12 @@
+.git
+.github
+.wrangler
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+LICENSE
+_test*
+*.dxf
+*.dwg
+*.pdf

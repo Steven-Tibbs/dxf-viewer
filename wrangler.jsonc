@@ -1,0 +1,7 @@
+{
+  // Static site: index.html is the whole app. Deploy with `npx wrangler deploy`.
+  "name": "dxf-viewer",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": ".", "not_found_handling": "single-page-application" },
+  "routes": [{ "pattern": "dxf.restrike.dev", "custom_domain": true }]
+}

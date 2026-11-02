@@ -4,13 +4,13 @@ A free, open-source DXF viewer that runs entirely in your browser. Open several 
 
 It's a single HTML file with no dependencies, no build step, and no server. Your drawings never leave your computer.
 
-**[Open the live viewer →](https://steven-tibbs.github.io/dxf-viewer/)**
+**[Open the live viewer →](https://dxf.restrike.dev/)**
 
 ![Model space with layers panel](docs/screenshot-model.jpg)
 
 ## Use it
 
-**Online:** go to **https://steven-tibbs.github.io/dxf-viewer/** and open your files. They're read locally by your browser and never uploaded.
+**Online:** go to **https://dxf.restrike.dev/** and open your files. They're read locally by your browser and never uploaded.
 
 **Offline:**
 
@@ -82,6 +82,10 @@ Everything is in [`index.html`](index.html):
 - **Flattening:** entities are flattened (blocks expanded, arcs and splines tessellated) into batches grouped by layer, color, linetype and lineweight.
 - **Canvas:** batches are drawn with cached `Path2D` objects, so redraws stay fast on large files.
 - **PDF writer:** a built-in writer emits vector paths and Helvetica text, compressed with the browser's native `CompressionStream`. It uses no PDF library.
+
+## Hosting
+
+The live viewer is a Cloudflare Workers static site (`wrangler.jsonc`) at dxf.restrike.dev. Deploy with `npx wrangler deploy`; `.assetsignore` keeps the repo files out. The old GitHub Pages address redirects there.
 
 ## Contributing
 
